@@ -2,8 +2,8 @@ DOKUMENTASI DATA LABELING DAN TRAIN-TEST SPLITTING PROYEK SUMMIT GYM
 Peran: Data Scientist Versi: Berdasarkan Parameter Final Synthetic Data
 Generator V2 (Revisi 7 Desember 2026)
 
-====================================================================== 1.
-TUJUAN DAN BATASAN PEKERJAAN
+======================================================================
+1.TUJUAN DAN BATASAN PEKERJAAN
 ======================================================================
 
 Dokumen ini menjelaskan proses data labeling dan train-test splitting
